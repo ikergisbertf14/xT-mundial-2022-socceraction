@@ -65,9 +65,7 @@ El notebook descarga los 64 partidos desde GitHub, así que tarda unos minutos. 
 
 ## Limitaciones
 
-- El xT premia el avance del balón, no la dificultad del pase.
-- Las conducciones no vienen de los datos: las infiere socceraction entre acciones consecutivas, y a veces unen cosas que no son una conducción real. La mayor caída del gráfico (minuto 59) es una "conducción" de 35 metros entre un pase fallado y un saque de banda.
-- Con un solo partido valorado no se puede generalizar.
+El xT premia el avance y no la dificultad del pase. Las conducciones tienen dos orígenes: en este partido, 1.044 son eventos `Carry` de StatsBomb y 63 las añade socceraction entre acciones consecutivas que no encajan. Esas 63 a veces unen cosas que no son una conducción real: la mayor caída del gráfico (minuto 59, −0,09) es una "conducción" de 35 metros entre un pase fallado y un saque de banda. Además, las conducciones pesan mucho: si solo se cuentan pases, cambia el orden del ranking. Con un solo partido valorado no se puede generalizar, y la cuadrícula, entrenada con 64 partidos, también tiene algo de ruido.
 
 ## Estructura
 
