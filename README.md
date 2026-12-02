@@ -53,7 +53,7 @@ Necesitas Python 3.9. En PowerShell:
 
 ```
 git clone https://github.com/ikergisbertf14/xT-mundial-2022-socceraction.git
-cd xt-mundial-2022-socceraction
+cd xT-mundial-2022-socceraction
 python -m venv .venv_xt
 .\.venv_xt\Scripts\Activate.ps1
 pip install -r requirements.txt
